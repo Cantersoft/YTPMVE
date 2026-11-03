@@ -1,6 +1,5 @@
 # YTPMVE
-YTPMidiVideoExtension (YTPMVE) is a scripting tool that automatically synchronizes clips to music patterns by MIDI data. Currently, this software is designed and provided only as a Vegas Pro extension. Due to the mediocrity and inaccessibility of Vegas Pro, there are plans to support DaVinci Resolve... at some point.
-
+YTP Midi Vegas Pro Extension (YTPMVE) is a Vegas Pro scripting tool that automatically synchronizes clips to music patterns by MIDI data. YTPMVD is the implementation for DaVinci Resolve: https://github.com/Cantersoft/YTPMVD
 
 ## Dependencies
 YTPMVE requires the following to run:
